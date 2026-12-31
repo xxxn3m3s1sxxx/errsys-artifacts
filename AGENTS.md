@@ -5,7 +5,7 @@ GitHub repository: https://github.com/xxxn3m3s1sxxx/errsys-artifacts (source bra
 
 ## For AI Agents
 
-This repository publishes static, machine-readable catalogs from the [@0xRAGE.404](https://www.youtube.com/@0xRAGE.404) YouTube channel (ERR.SYS). All listed URLs below are unauthenticated HTTPS GET endpoints.
+This repository publishes static, machine-readable catalogs from the [@0xRAGE.404](https://www.youtube.com/@0xRAGE.404) YouTube channel (ERR.SYS). All listed URLs below are unauthenticated HTTPS GET endpoints. All listed files are encoded UTF-8 **without BOM** with LF line endings.
 
 **No hosted MCP endpoint:** `server-card.json` has `endpoints: []` (even though its `capabilities` object contains `"tools": true` and `"resources": true`). There is **no MCP server URL** to send JSON-RPC requests to; treat `server-card.json` as descriptive metadata only. Its `skills` (`video-research`, `script-generation`, `seo-optimization`) describe the upstream video production pipeline, not remotely callable tools.
 

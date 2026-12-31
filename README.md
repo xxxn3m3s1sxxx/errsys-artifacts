@@ -4,7 +4,7 @@ Machine-readable catalogs and metadata for [@0xRAGE.404](https://www.youtube.com
 
 ## For AI Agents
 
-All live catalog artifacts are static files served over HTTPS without authentication. Start at [llms.txt](https://xxxn3m3s1sxxx.github.io/errsys-artifacts/llms.txt) or read [AGENTS.md](https://xxxn3m3s1sxxx.github.io/errsys-artifacts/AGENTS.md).
+All live catalog artifacts are static files served over HTTPS without authentication. Start at [llms.txt](https://xxxn3m3s1sxxx.github.io/errsys-artifacts/llms.txt) or read [AGENTS.md](https://xxxn3m3s1sxxx.github.io/errsys-artifacts/AGENTS.md). All endpoints serve UTF-8 **without byte-order mark (BOM)** and LF line endings.
 
 ### Quick Start
 
