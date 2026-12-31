@@ -53,7 +53,7 @@ Real line from `llms.txt`:
 ### `uvc-catalog.json` Video Object Fields
 
 Every element of `videos` has these keys (verified across all 184 entries):
-- `video_id` (string, 11-char YouTube ID), `url` (`https://youtu.be/<video_id>`)
+- `video_id` (string, 11-char YouTube ID, or `""` for 16 pending entries), `url` (`https://youtu.be/<video_id>`, or `""` for those 16)
 - `title` (string), `topic` (string), `description` (string), `hook` (string, may be `""`)
 - `tags` (array of tag strings — full tag list, unlike the single tag in `llms.txt`), `chapters` (array)
 - `upload_date` (`"YYYY-MM-DD"` string, or `""` for 16 of the `public: false` entries)
